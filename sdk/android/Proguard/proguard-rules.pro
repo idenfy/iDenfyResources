@@ -83,8 +83,6 @@
 }
 -keepclassmembers public class com.idenfy.idenfysdk.core.networking.models** { *; }
 
--keep class biz.smartengines.smartid** { *; }
-
 # Coroutines
 -keep class kotlinx.coroutines.android.AndroidDispatcherFactory {*;}
 -keepnames class kotlinx.coroutines.internal.MainDispatcherFactory {}
@@ -222,32 +220,8 @@
 -keep class com.idenfy.idenfySdk.features.onboarding.consts.** { *; }
 -keepclassmembers class com.idenfy.idenfySdk.features.onboarding.consts.** { *; }
 
--keepnames @kotlin.Metadata class biz.smartengines.**
--keep class biz.smartengines.** { *; }
--keepclassmembers class biz.smartengines.** { *; }
-
--keepnames @kotlin.Metadata class com.smartengines.common.**
--keep class com.smartengines.common.** { *; }
--keepclassmembers class com.smartengines.common.** { *; }
-
--keepnames @kotlin.Metadata class com.smartengines.id.**
--keep class com.smartengines.id.** { *; }
--keepclassmembers class com.smartengines.id.** { *; }
-
 -keepclasseswithmembernames class * {
  native <methods>;
-}
-
--keep class biz.smartengines.smartid.swig.* {
- public <methods>;
-}
-
--keep class com.smartengines.common.* {
- public <methods>;
-}
-
--keep class com.smartengines.id.* {
- public <methods>;
 }
 
 -keepnames @kotlin.Metadata class com.idenfy.idenfySdk.nfcreading.domain.usecases.NFCReadingUseCase

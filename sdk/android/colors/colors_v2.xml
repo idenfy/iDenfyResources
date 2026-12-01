@@ -23,7 +23,6 @@
     <color name="idenfyRedColorV2">#F44336</color>
     <color name="idenfyErrorRedColorV2">#C1170B</color>
     <color name="idenfyErrorLightRedColorV2">#FFEBEE</color>
-    <color name="idenfyGreenColorV2">#9CEE13</color>
     <color name="idenfyGrayColorV2">#CFD8DC</color>
     <color name="idenfyTransparentCameraOverlay">#60ffffff</color>
     <color name="idenfyHelpSheetOverlay">#99000000</color>

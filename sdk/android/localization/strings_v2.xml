@@ -154,35 +154,37 @@
     <!--Idenfy Camera OnBoarding View V2-->
     <string name="idenfy_camera_onboarding_view_continue_button_title_v2">CONTINUE</string>
     <string name="idenfy_camera_onboarding_view_continue_disabled_button_title_v2">CONTINUE IN **x** …</string>
-    <string name="idenfy_camera_onboarding_view_liveness_instructions_description_part_1">Make sure you are in the bright environment</string>
-    <string name="idenfy_camera_onboarding_view_liveness_instructions_description_part_2">Click «I\'m Ready» when prompted and follow the instructions</string>
-    <string name="idenfy_camera_onboarding_view_liveness_instructions_description_part_3">You will need to move closer or away from the camera to complete this check</string>
-
-    <!--Idenfy Camera Static OnBoarding View V2-->
-    <string name="idenfy_camera_static_onboarding_view_face_instructions_title">Please follow the instructions below:</string>
-    <string name="idenfy_camera_static_onboarding_view_instructions_title">Make sure the picture of your selected document is:</string>
-    <string name="idenfy_camera_static_onboarding_view_instructions_trusted_partner_title">Place your document to fit all angles into the frame:</string>
-    <string name="idenfy_camera_static_onboarding_view_instructions_description_part_1">Clearly visible and NOT Blurry</string>
-    <string name="idenfy_camera_static_onboarding_view_instructions_description_part_2">Well lit and not Covered by a shadow</string>
-    <string name="idenfy_camera_static_onboarding_view_instructions_description_part_3">Not covered by the reflection of light/glare</string>
-    <string name="idenfy_camera_static_onboarding_view_instructions_description_part_4">Not blocked by a finger and fits the white frame</string>
-    <string name="idenfy_camera_static_onboarding_view_instructions_description_part_5">An original document and not a copy of it</string>
-    <string name="idenfy_camera_static_onboarding_view_instructions_trusted_partner_document_description_part_1">Check if your device’s camera is clean, not blurry</string>
-    <string name="idenfy_camera_static_onboarding_view_instructions_trusted_partner_document_description_part_2">Turn off the camera flash to prevent reflections</string>
-    <string name="idenfy_camera_static_onboarding_view_instructions_trusted_partner_document_description_part_3">Ensure good lighting to avoid glare or shadow</string>
-    <string name="idenfy_camera_static_onboarding_view_instructions_trusted_partner_document_description_part_4">Hold the document steadily without covering its data</string>
-    <string name="idenfy_camera_static_onboarding_view_instructions_trusted_partner_document_description_part_5">Do not cover document corners with your fingers</string>
+    <string name="idenfy_onboarding_title_document">Before you capture your document</string>
+    <string name="idenfy_onboarding_title_face">Before you take your selfie</string>
+    <string name="idenfy_onboarding_description">Follow the tips below for the best result.</string>
+    <string name="idenfy_onboarding_tip_document_1_title">Keep it uncovered</string>
+    <string name="idenfy_onboarding_tip_document_1_desc">Keep your fingers off the document. Fit all four corners inside the frame.</string>
+    <string name="idenfy_onboarding_tip_document_2_title">Good lighting</string>
+    <string name="idenfy_onboarding_tip_document_2_desc">Place the document on a flat surface near a light source. Avoid shadows and glare.</string>
+    <string name="idenfy_onboarding_tip_face_1_title">Good lighting</string>
+    <string name="idenfy_onboarding_tip_face_1_desc">Face a window or lamp. Avoid standing with light behind you.</string>
+    <string name="idenfy_onboarding_tip_face_2_title">Stay in the oval</string>
+    <string name="idenfy_onboarding_tip_face_2_desc">Keep your chin and forehead inside the frame. Don\’t tilt your head.</string>
+    <string name="idenfy_onboarding_tip_face_3_title">Remove accessories</string>
+    <string name="idenfy_onboarding_tip_face_3_desc">No glasses, hats, or masks during capture.</string>
+    <string name="idenfy_onboarding_tip_liveness_1_title">Good lighting</string>
+    <string name="idenfy_onboarding_tip_liveness_1_desc">Face a window or lamp. Avoid standing with light behind you.</string>
+    <string name="idenfy_onboarding_tip_liveness_2_title">Follow the instructions</string>
+    <string name="idenfy_onboarding_tip_liveness_2_desc">On-screen guidance will appear. Follow each step carefully and move smoothly.</string>
+    <string name="idenfy_onboarding_tip_liveness_3_title">Right distance</string>
+    <string name="idenfy_onboarding_tip_liveness_3_desc">You will need to move closer or away from the camera to complete this check.</string>
+    <string name="idenfy_camera_preview_title_prefix">Capture the %s</string>
+    <string name="idenfy_camera_preview_document_description">Keep your fingers off the document and fit all four corners inside the frame.</string>
 
     <!--Idenfy Document Camera Preview Session View V2-->
-    <string name="idenfy_document_camera_preview_session_view_information_step_front_document_type_id_card_title_v2">Front of identity card</string>
-    <string name="idenfy_document_camera_preview_session_view_information_step_back_document_type_id_card_title_v2">Back of identity card</string>
+    <string name="idenfy_document_camera_preview_session_view_information_step_front_document_type_id_card_title_v2">Front of ID card</string>
+    <string name="idenfy_document_camera_preview_session_view_information_step_back_document_type_id_card_title_v2">Back of ID card</string>
     <string name="idenfy_document_camera_preview_session_view_information_step_front_document_type_other_title_v2">Front of document</string>
     <string name="idenfy_document_camera_preview_session_view_information_step_back_document_type_other_title_v2">Back of document</string>
     <string name="idenfy_document_camera_preview_session_view_information_step_front_document_type_residence_permit_title_v2">Front of residence permit</string>
     <string name="idenfy_document_camera_preview_session_view_information_step_back_document_type_residence_permit_title_v2">Back of residence permit</string>
     <string name="idenfy_document_camera_preview_session_view_information_step_front_document_type_driver_license_title_v2">Front of driver\'s license</string>
     <string name="idenfy_document_camera_preview_session_view_information_step_back_document_type_driver_license_title_v2">Back of driver\'s license</string>
-    <string name="idenfy_document_camera_preview_session_view_information_step_front_document_type_passport_cover_title_v2">Front of passport cover</string>
     <string name="idenfy_document_camera_preview_session_view_information_step_front_document_type_passport_title_v2">Passport face page</string>
     <string name="idenfy_document_camera_preview_session_view_information_step_front_document_type_proof_of_address_title_v2">Proof of address</string>
     <string name="idenfy_document_camera_preview_session_view_information_step_front_document_type_second_proof_of_address_title_v2">Second proof of address</string>
@@ -220,7 +222,6 @@
     <string name="idenfy_document_camera_preview_session_view_information_step_front_document_type_work_permit_title_v2">Front of work permit</string>
     <string name="idenfy_document_camera_preview_session_view_information_step_back_document_type_work_permit_title_v2">Back of work permit</string>
     <string name="idenfy_document_camera_preview_session_view_information_description_v2">Place your document into the frame and take a clear photo</string>
-    <string name="idenfy_document_camera_preview_session_view_information_auto_capture_description_v2">Place your document into the frame and wait for it to be scanned</string>
     <string name="idenfy_document_camera_preview_session_view_details_upload_file_type_alert_title_v2_default">Please choose a file type</string>
     <string name="idenfy_document_camera_preview_session_view_details_upload_file_type_alert_description_v2_default">Which file type would you like to upload?</string>
     <string name="idenfy_document_camera_preview_session_view_details_upload_image_file_type_alert_title_v2_default">Photo</string>
@@ -228,7 +229,6 @@
     <string name="idenfy_document_and_face_camera_preview_session_information_instructions_dialog_title">How to identify?</string>
     <string name="idenfy_document_and_face_camera_preview_session_information_instructions_dialog_button_title">SKIP INSTRUCTIONS</string>
     <string name="idenfy_document_and_face_camera_preview_session_information_instructions_dialog_face_description">Make sure your selfie is clearly visible and fits the white frame</string>
-    <string name="idenfy_document_and_face_camera_preview_session_information_instructions_dialog_description_part_1">Make sure the light source is in front and not behind you</string>
     <string name="idenfy_document_and_face_camera_preview_session_information_instructions_dialog_description_part_2">Make sure the picture of your selected document is: Clearly visible and NOT Blurry</string>
     <string name="idenfy_document_and_face_camera_preview_session_information_instructions_dialog_description_part_3">Make sure the picture of your selected document is: Well lit and not Covered by a shadow</string>
     <string name="idenfy_document_and_face_camera_preview_session_information_instructions_dialog_description_part_4">Make sure the picture of your selected document is: Not covered by the reflection of light/glare</string>
@@ -245,77 +245,6 @@
     <string name="idenfy_document_angle_detection_time_out_alert_retry_button">Retry</string>
 
     <!--Idenfy Document Camera Results View V2-->
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_id_card_title_v2">Front of identity card</string>
-    <string name="idenfy_document_camera_results_view_information_step_back_document_type_id_card_title_v2">Back of identity card</string>
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_other_title_v2">Front of document</string>
-    <string name="idenfy_document_camera_results_view_information_step_back_document_type_other_title_v2">Back of document</string>
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_residence_permit_title_v2">Front of residence permit</string>
-    <string name="idenfy_document_camera_results_view_information_step_back_document_type_residence_permit_title_v2">Back of residence permit</string>
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_driver_license_title_v2">Front of driver\'s license</string>
-    <string name="idenfy_document_camera_results_view_information_step_back_document_type_driver_license_title_v2">Back of driver\'s license</string>
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_passport_cover_title_v2">Front of passport cover</string>
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_passport_title_v2">Passport face page</string>
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_proof_of_address_title_v2">Proof of address</string>
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_second_proof_of_address_title_v2">Second proof of address</string>
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_visa_title_v2">Front of visa</string>
-    <string name="idenfy_document_camera_results_view_information_step_back_document_type_visa_title_v2">Back of visa</string>
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_border_crossing_title_v2">Front of border crossing card</string>
-    <string name="idenfy_document_camera_results_view_information_step_back_document_type_border_crossing_title_v2">Back of border crossing card</string>
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_asylum_title_v2">Front of Asylum residence permit</string>
-    <string name="idenfy_document_camera_results_view_information_step_back_document_type_asylum_title_v2">Back of Asylum residence permit</string>
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_national_passport_title_v2">Front of national passport</string>
-    <string name="idenfy_document_camera_results_view_information_step_back_document_type_national_passport_title_v2">Back of national passport</string>
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_provisional_driver_license_title_v2">Front of provisional driver license</string>
-    <string name="idenfy_document_camera_results_view_information_step_back_document_type_provisional_driver_license_title_v2">Back of provisional driver license</string>
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_voter_card_title_v2">Front of voter card</string>
-    <string name="idenfy_document_camera_results_view_information_step_back_document_type_voter_card_title_v2">Back of voter card</string>
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_old_id_card_title_v2">Front of old ID card</string>
-    <string name="idenfy_document_camera_results_view_information_step_back_document_type_old_id_card_title_v2">Back of old ID card</string>
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_travel_card_title_v2">Front of travel card</string>
-    <string name="idenfy_document_camera_results_view_information_step_back_document_type_travel_card_title_v2">Back of travel card</string>
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_photo_card_title_v2">Front of photo card</string>
-    <string name="idenfy_document_camera_results_view_information_step_back_document_type_photo_card_title_v2">Back of photo card</string>
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_military_card_title_v2">Front of military (veteran) card</string>
-    <string name="idenfy_document_camera_results_view_information_step_back_document_type_military_card_title_v2">Back of military (veteran) card</string>
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_proof_of_age_card_title_v2">Front of proof of age card</string>
-    <string name="idenfy_document_camera_results_view_information_step_back_document_type_proof_of_age_card_title_v2">Back of proof of age card</string>
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_diplomatic_id_card_title_v2">Front of diplomatic ID</string>
-    <string name="idenfy_document_camera_results_view_information_step_back_document_type_diplomatic_id_card_title_v2">Back of diplomatic ID</string>
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_pan_card_title_v2">Front of PAN card</string>
-    <string name="idenfy_document_camera_results_view_information_step_back_document_type_pan_card_title_v2">Back of PAN card</string>
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_aadhaar_card_title_v2">Front of aadhaar card</string>
-    <string name="idenfy_document_camera_results_view_information_step_back_document_type_aadhaar_card_title_v2">Back of aadhaar card</string>
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_address_card_title_v2">Front of address card</string>
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_social_security_card_title_v2">Front of social security card</string>
-    <string name="idenfy_document_camera_results_view_information_step_back_document_type_social_security_card_title_v2">Back of social security card</string>
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_work_permit_title_v2">Front of work permit</string>
-    <string name="idenfy_document_camera_results_view_information_step_back_document_type_work_permit_title_v2">Back of work permit</string>
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_id_card_description_placeholder_v2">Is your **front of identity card** clearly visible and in the frame?</string>
-    <string name="idenfy_document_camera_results_view_information_step_back_document_type_id_card_description_placeholder_v2">Is your **back of identity card** clearly visible and in the frame?</string>
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_other_description_placeholder_v2">Is your **front of document** clearly visible and in the frame?</string>
-    <string name="idenfy_document_camera_results_view_information_step_back_document_type_other_description_placeholder_v2">Is your **back of document** clearly visible and in the frame?</string>
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_residence_permit_description_placeholder_v2">Is your **front of residence permit** clearly visible and in the frame?</string>
-    <string name="idenfy_document_camera_results_view_information_step_back_document_type_residence_permit_description_placeholder_v2">Is your **back of residence permit** clearly visible and in the frame?</string>
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_driver_license_description_placeholder_v2">Is your **front of driver\'s license** clearly visible and in the frame?</string>
-    <string name="idenfy_document_camera_results_view_information_step_back_document_type_driver_license_description_placeholder_v2">Is your **back of driver\'s license** clearly visible and in the frame?</string>
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_passport_cover_description_placeholder_v2">Is your **front of passport cover** clearly visible and in the frame?</string>
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_proof_of_address_description_placeholder_v2">Is your **proof of address** clearly visible and in the frame?</string>
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_second_proof_of_address_description_placeholder_v2">Is your **second proof of address** clearly visible and in the frame?</string>
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_passport_description_placeholder_v2">Is your **passport face page** clearly visible and in the frame?</string>
-    <string name="idenfy_document_camera_results_view_information_description_part_1_v2">Is your</string>
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_id_card_description_part_2_v2">front of identity card</string>
-    <string name="idenfy_document_camera_results_view_information_step_back_document_type_id_card_description_part_2_v2">back of identity card</string>
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_other_description_part_2_v2">front of document</string>
-    <string name="idenfy_document_camera_results_view_information_step_back_document_type_other_description_part_2_v2">back of document</string>
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_residence_permit_description_part_2_v2">front of residence permit</string>
-    <string name="idenfy_document_camera_results_view_information_step_back_document_type_residence_permit_description_part_2_v2">back of residence permit</string>
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_driver_license_description_part_2_v2">front of driver\'s license</string>
-    <string name="idenfy_document_camera_results_view_information_step_back_document_type_driver_license_description_part_2_v2">back of driver\'s license</string>
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_passport_cover_description_part_2_v2">front of passport cover</string>
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_proof_of_address_description_part_2_v2">proof of address</string>
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_second_proof_of_address_description_part_2_v2">second proof of address</string>
-    <string name="idenfy_document_camera_results_view_information_step_front_document_type_passport_description_part_2_v2">passport face page</string>
-    <string name="idenfy_document_camera_results_view_information_description_part_3_v2">clearly visible and in the frame?</string>
     <string name="idenfy_document_camera_results_view_details_first_title_v2_front">Is the picture of your face clearly visible?</string>
     <string name="idenfy_document_camera_results_view_details_second_title_v2_front">Can you clearly read the details of the document?</string>
     <string name="idenfy_document_camera_results_view_details_first_title_v2_back">Is it the back of the document?</string>
@@ -326,17 +255,14 @@
     <!--Idenfy Face Camera Preview Session View V2-->
     <string name="idenfy_face_camera_preview_session_description_v2">Place your face into the marked area and take a clear photo</string>
     <string name="idenfy_face_camera_preview_title_v2">Take your face photo</string>
-    <string name="idenfy_face_camera_preview_session_face_too_close_description_v2">Your face is too close</string>
-    <string name="idenfy_face_camera_preview_session_face_too_far_description_v2">Your face is too far</string>
+    <string name="idenfy_face_camera_preview_session_face_too_close_description_v2">Move further from the camera</string>
+    <string name="idenfy_face_camera_preview_session_face_too_far_description_v2">Move closer to the camera</string>
     <string name="idenfy_face_camera_preview_session_face_outside_oval_description_v2">Your face is outside the marked area</string>
     <string name="idenfy_face_camera_preview_session_face_inside_oval_description_v2">Perfect! Now take a clear photo</string>
     <string name="idenfy_face_camera_preview_session_too_many_faces_description_v2">Too many faces detected</string>
     <string name="idenfy_face_camera_preview_session_eyes_closed_description_v2">Your eyes are closed</string>
 
     <!--Idenfy Face Camera Results View V2-->
-    <string name="idenfy_face_camera_results_title_v2">Confirm face photo</string>
-    <string name="idenfy_face_camera_results_description_v2">Is your face photo clearly visible and in the frame?</string>
-    <string name="idenfy_document_camera_results_view_information_step_face_description_placeholder_v2">Is your **face photo** clearly visible and in the frame?</string>
     <string name="idenfy_face_camera_results_view_details_first_title_v2">Is your face clearly visible and close enough for inspection?</string>
 
     <!--Idenfy Document And Face Results View V2-->
@@ -346,15 +272,14 @@
     <string name="idenfy_document_and_face_camera_results_button_next_step_title_v2">YES, CONTINUE</string>
 
     <!--Upload document photo V2-->
-    <string name="idenfy_upload_results_view_information_step_front_document_type_id_card_title_v2">Front of identity card</string>
-    <string name="idenfy_upload_results_view_information_step_back_document_type_id_card_title_v2">Back of identity card</string>
+    <string name="idenfy_upload_results_view_information_step_front_document_type_id_card_title_v2">Front of ID card</string>
+    <string name="idenfy_upload_results_view_information_step_back_document_type_id_card_title_v2">Back of ID card</string>
     <string name="idenfy_upload_results_view_information_step_front_document_type_other_title_v2">Front of document</string>
     <string name="idenfy_upload_results_view_information_step_back_document_type_other_title_v2">Back of document</string>
     <string name="idenfy_upload_results_view_information_step_front_document_type_residence_permit_title_v2">Front of residence permit</string>
     <string name="idenfy_upload_results_view_information_step_back_document_type_residence_permit_title_v2">Back of residence permit</string>
     <string name="idenfy_upload_results_view_information_step_front_document_type_driver_license_title_v2">Front of driver\'s license</string>
     <string name="idenfy_upload_results_view_information_step_back_document_type_driver_license_title_v2">Back of driver\'s license</string>
-    <string name="idenfy_upload_results_view_information_step_front_document_type_passport_cover_title_v2">Front of passport cover</string>
     <string name="idenfy_upload_results_view_information_step_front_document_type_passport_title_v2">Passport face page</string>
     <string name="idenfy_upload_results_view_information_step_front_document_type_proof_of_address_title_v2">Proof of address</string>
     <string name="idenfy_upload_results_view_information_step_front_document_type_second_proof_of_address_title_v2">Second proof of address</string>
@@ -407,9 +332,8 @@
     <string name="idenfy_identification_results_identification_status_loading_description_v2">Please wait while we set things up for you!</string>
     <string name="idenfy_identification_results_identification_status_error_title_v2">Identity verification failed</string>
     <string name="idenfy_identification_results_identification_status_suspected_title_v2">Your verification requires additional review</string>
-    <string name="idenfy_identification_results_step_front_document_type_id_card_title_v2">Front of identity card</string>
-    <string name="idenfy_identification_results_step_back_document_type_id_card_title_v2">Back of identity card</string>
-    <string name="idenfy_identification_results_step_passport_cover_title_v2">Front of passport cover</string>
+    <string name="idenfy_identification_results_step_front_document_type_id_card_title_v2">Front of ID card</string>
+    <string name="idenfy_identification_results_step_back_document_type_id_card_title_v2">Back of ID card</string>
     <string name="idenfy_identification_results_step_proof_of_address_title_v2">Proof of address</string>
     <string name="idenfy_identification_results_step_second_proof_of_address_title_v2">Second proof of address</string>
     <string name="idenfy_identification_results_step_front_document_type_passport_title_v2">Passport face page</string>
@@ -463,7 +387,6 @@
     <string name="idenfy_identification_results_mrz_not_found_continue_button_title_v2">I AM SURE</string>
     <string name="idenfy_identification_results_mismatch_dialog_tags_description">Additionally:</string>
     <string name="idenfy_identification_results_mismatch_dialog_continue_button_title_v2">CONTINUE</string>
-    <string name="idenfy_identification_results_mismatch_dialog_continue_disabled_button_title_v2">CONTINUE IN **x** …</string>
 
     <!--Idenfy Identification Results Suspected View V2-->
     <string name="idenfy_identification_results_suspected_view_title_v2">Your information has been submitted</string>
@@ -486,10 +409,6 @@
     <string name="idenfy_manual_reviewing_status_waiting_view_time_left_title_v2">TIME LEFT</string>
 
     <!--Idenfy Manual Reviewing Identification Results Status Waiting Stop Waiting Identification Alert V2-->
-    <string name="idenfy_alert_title_manual_reviewing_status_waiting_terminate_information">Abort verification</string>
-    <string name="idenfy_alert_message_manual_reviewing_status_waiting_terminate_information">Are you sure you want to abort verification?</string>
-    <string name="idenfy_alert_positive_button_manual_reviewing_status_waiting_terminate_information">YES</string>
-    <string name="idenfy_alert_negative_button_manual_reviewing_status_waiting_terminate_information">NO</string>
 
     <!--Idenfy Manual Reviewing Identification Results Status Approved View V2-->
     <string name="idenfy_manual_reviewing_status_approved_view_information_title_v2">Your Verification Was Successful!</string>
@@ -545,10 +464,6 @@
     <string name="idenfy_nfc_required_view_information_description_v2">Please use a mobile phone with built-in NFC tag reader</string>
 
     <!--Idenfy Manual Reviewing Identification Results Status Waiting Stop Waiting Identification Alert V2-->
-    <string name="idenfy_alert_title_manual_reviewing_status_waiting_stop_waiting_information">Abort verification</string>
-    <string name="idenfy_alert_message_manual_reviewing_status_waiting_stop_waiting_information">Are you sure you want to abort verification?</string>
-    <string name="idenfy_alert_positive_button_manual_reviewing_status_waiting_stop_waiting_information">YES</string>
-    <string name="idenfy_alert_negative_button_manual_reviewing_status_waiting_stop_waiting_information">NO</string>
 
     <!-- Idenfy Additional Support View V2-->
     <string name="idenfy_additional_support_view_title">You have canceled the verification process</string>
@@ -562,11 +477,7 @@
 
     <!-- Face Authentication Initial View V2-->
     <string name="idenfy_face_authentication_initial_view_failed_title_part_1">You have</string>
-    <string name="idenfy_face_authentication_initial_view_failed_title_part_2">3</string>
     <string name="idenfy_face_authentication_initial_view_failed_title_part_3">attempts to authenticate yourself!</string>
-    <string name="idenfy_face_authentication_initial_view_failed_title_placeholder">You have **3** attempts to authenticate yourself!</string>
-    <string name="idenfy_face_authentication_initial_view_button_title">CONTINUE</string>
-    <string name="idenfy_face_authentication_initial_view_alert_message">Face verification failed!</string>
 
     <!-- Face Authentication Results V2-->
     <string name="idenfy_face_authentication_results_success_title">Successful authentication</string>
@@ -593,7 +504,6 @@
     <string name="idenfy_bank_verification_bank_not_listed_checkbox_title">My bank is not listed here</string>
     <string name="idenfy_bank_verification_bank_not_listed_information_alert_title">My bank is not listed here</string>
     <string name="idenfy_bank_verification_bank_not_listed_information_alert_description">If your bank isn’t listed, select this option to proceed to the next step without verification.</string>
-    <string name="idenfy_bank_verification_agree_to_terms_checkbox_title">I agree to share my bank details with the party requesting verification</string>
     <string name="idenfy_bank_verification_continue_button_title">VERIFY BANK DETAILS</string>
     <string name="idenfy_bank_verification_continue_button_continue_title">CONTINUE</string>
     <string name="idenfy_bank_verification_continue_button_skip_title">SKIP VERIFICATION AND CONTINUE</string>
@@ -685,9 +595,7 @@
     <string name="idenfy_bank_card_camera_title">Capture your card</string>
     <string name="idenfy_bank_card_camera_description">Position your card within the frame and hold steady.</string>
     <string name="idenfy_bank_card_camera_back_title">Capture the other side</string>
-    <string name="idenfy_bank_card_camera_back_description">Position your card within the frame and hold steady.</string>
     <string name="idenfy_bank_card_inspect_title">Inspect captured card</string>
-    <string name="idenfy_bank_card_inspect_description">Make sure the full card is visible and the image is clear.</string>
     <string name="idenfy_bank_card_inspect_question_1">Is the card fully within the frame?</string>
     <string name="idenfy_bank_card_inspect_question_2">Are there no fingers or objects covering the card?</string>
     <string name="idenfy_bank_card_flip_title">Flip your card</string>
@@ -697,7 +605,6 @@
     <string name="idenfy_bank_card_upload_description">Make sure the document clearly shows your card number and cardholder name.</string>
     <string name="idenfy_bank_card_upload_click">Click to upload</string>
     <string name="idenfy_bank_card_upload_file_hint">Max file size 5MB. PDF files</string>
-    <string name="idenfy_bank_card_upload_button">UPLOAD A FILE</string>
     <string name="idenfy_bank_card_upload_review_title">Review uploaded document</string>
     <string name="idenfy_bank_card_upload_review_question_1">Is the card fully within the frame?</string>
     <string name="idenfy_bank_card_upload_review_question_2">Are there no fingers or objects covering the card?</string>

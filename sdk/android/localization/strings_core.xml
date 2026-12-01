@@ -2,7 +2,6 @@
 <resources>
     <!--*Shared strings*-->
     <!--Idenfy Permissions-->
-    <string name="idenfy_permission_asks_to_provide_camera_permission_manually">Provide permissions manually</string>
 
     <!--Idenfy Error messages-->
     <string name="IDENFY_FACE_LIVENESS_MESSAGE">Too many times failed the liveness check</string>
@@ -13,15 +12,11 @@
     <string name="IDENFY_NFC_REQUIRED_MESSAGE">Device with NFC required!</string>
     <string name="IDENFY_CONTACT_VERIFICATION_EXPIRED_MESSAGE">Unfortunately, we couldn\'t verify your phone number because the time limit expired or you used all your attempts. Your ID verification has ended.</string>
 
-    <!--Idenfy navigation-->
-    <string name="idenfy_common_title_navigation_back">Back</string>
-
     <!--Idenfy Identification Results Additional Information-->
     <string name="idenfy_identification_results_title_additional_info_uploading_front_document_photo">Uploading document\'s front photo…</string>
     <string name="idenfy_identification_results_title_additional_info_uploading_back_document_photo">Uploading document\'s back photo…</string>
     <string name="idenfy_identification_results_title_additional_info_uploading_face_document_photo">Uploading document\'s face photo…</string>
     <string name="idenfy_identification_results_title_additional_info_uploading_liveness_document_photo">Checking liveness…</string>
-    <string name="idenfy_identification_results_title_additional_info_uploading_passport_cover_photo">Uploading passport cover photo…</string>
     <string name="idenfy_identification_results_title_additional_info_uploading_proof_of_address_photo">Uploading proof of address photo…</string>
     <string name="idenfy_identification_results_title_additional_info_uploading_second_proof_of_address_photo">Uploading second proof of address photo…</string>
 
@@ -54,7 +49,6 @@
 
     <!--Document Analysis Alert-->
     <string name="idenfy_alert_positive_button_document_analysis_information">Continue</string>
-    <string name="idenfy_alert_title_document_analysis_information">OH NO!</string>
     <string name="idenfy_alert_message_document_analysis_information">Could not determine document type. Please select document type in the next step.</string>
 
     <!--Abort Identification Alert-->
@@ -72,12 +66,14 @@
     <!--Unknown Document Analysis Alert-->
     <string name="idenfy_document_and_face_camera_results_document_analysis_title">Analysing…</string>
     <string name="idenfy_document_and_face_camera_results_document_analysis_description">Please wait a moment.</string>
+    <string name="idenfy_loading_dialog_description">This usually takes just a few seconds.</string>
+    <string name="idenfy_document_camera_feedback_fit_within_frame">Fit within the frame</string>
+    <string name="idenfy_document_camera_feedback_hold_still">Hold still…</string>
 
     <!--Idenfy Liveness Failed Alert-->
     <string name="idenfy_alert_positive_button_liveness_default_error">PROCEED</string>
     <string name="idenfy_alert_title_liveness_default_error">Liveness check was unsuccessful</string>
     <string name="idenfy_alert_message_liveness_default_error">Liveness check failed, please try again.</string>
-    <string name="idenfy_alert_message_liveness_face_timeout_error">Face liveness check time is up. Please try again.</string>
     <string name="idenfy_alert_message_liveness_locked_out_error">Face verification time is up. Please try again.</string>
     <string name="idenfy_alert_title_liveness_locked_out_error">Time is up</string>
     <string name="idenfy_alert_button_liveness_cancel_verification">Cancel verification</string>
@@ -92,8 +88,6 @@
     <string name="idenfy_alert_positive_button_camera_failure">Continue</string>
 
     <!--Auto Capture Messages -->
-    <string name="idenfy_document_camera_results_view_document_front_not_in_frame_message">Make sure the front of the document fits into the white frame and does not go beyond the edges of the frame, and the document shown is not blurred and is clearly legible.</string>
-    <string name="idenfy_document_camera_results_view_document_back_not_in_frame_message">Make sure the back of the document fits into the white frame and does not go beyond the edges of the frame, and the document shown is not blurred and is clearly legible.</string>
 
     <!--Blur Glare Messages -->
     <string name="idenfy_document_blur_glare_warning_document_not_found">Document is not found!</string>
